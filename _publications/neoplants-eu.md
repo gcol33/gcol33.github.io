@@ -10,7 +10,7 @@ category_url: "/publications/"
 thumbnail: "/assets/images/content/neoplants-eu.jpg"
 thumbnail_webp: "/assets/images/content/neoplants-eu.webp"
 authors: "Colling G."
-external_url: "https://doi.org/10.5281/zenodo.23636779"
+external_url: "https://doi.org/10.5281/zenodo.23636778"
 tags: [dataset, invasive-species]
 breadcrumb:
   - name: "Home"
@@ -22,7 +22,7 @@ breadcrumb:
   - name: "NeoPlants-EU dataset"
 ---
 
-Dataset on Zenodo, version 1.0, CC BY 4.0.
+Dataset on Zenodo, CC BY 4.0. The link opens the newest version.
 
 ## About
 
