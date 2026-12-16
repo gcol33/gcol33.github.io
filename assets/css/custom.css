@@ -782,6 +782,13 @@ nav .dropdown-menu .nav-link {
     background-image: url("/assets/images/responsive/background-hero-dark-1600.webp");
 }
 
+@media (max-width: 991.98px) {
+    #main-content #hero-writer > .container {
+        /* clears the 100px diagonal .svg-divider at the section's bottom right */
+        padding-bottom: 100px;
+    }
+}
+
 @media (max-width: 767.98px) {
     #navbar {
         padding-top: calc(8px + env(safe-area-inset-top, 0px));
