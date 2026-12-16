@@ -30,7 +30,7 @@ The scores look low because the test run is a single realisation. Its year-to-ye
 
 ## The approach
 
-With only three training scenarios, every statistical relation between forcing and climate is estimated from three examples. I went for an analog emulator that keeps the model's own physics in the output: each future year is assembled from daily fields of training years that the model actually produced, chosen and shifted to match the expected global warming of the target year. The warming coordinate comes from the forcings alone, as a weighted mix of the training runs whose forcings bracket SSP2-4.5. Per-cell responses then map the donor days onto the target climate, with separate treatment for quantities that behave nonlinearly near thresholds, such as frost and freezing days.
+With only three training scenarios, every statistical relation between forcing and climate is estimated from three examples. I went for an analog emulator that keeps the model's own physics in the output: each future year is assembled from daily fields of the training runs, chosen and shifted to match the expected global warming of the target year. The warming coordinate comes from the forcings alone, as a weighted mix of the training runs whose forcings bracket SSP2-4.5. Per-cell responses then map the donor days onto the target climate, with separate treatment for quantities that behave nonlinearly near thresholds, such as frost and freezing days.
 
 The rules allow an unweighted mean over realisations of the same emulator, so the submitted entry averages many realisations from two generators of daily fields. The last improvement corrected the emulator's late-century warm bias by region and season, with every candidate correction derived from the training runs.
 

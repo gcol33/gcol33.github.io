@@ -25,7 +25,7 @@ breadcrumb:
 
 ## Species Distribution Modeling (SDM)
 
-In the first lecture, before turning to Bayesian frameworks or tree ensembles, we revisited the basic structure of species distribution models (SDMs) and what they actually estimate. *Given a set of environmental conditions, what is the probability that a species occurs at a given site?*
+In the first lecture, before turning to Bayesian frameworks or tree ensembles, we revisited the basic structure of species distribution models (SDMs) and what they estimate. *Given a set of environmental conditions, what is the probability that a species occurs at a given site?*
 
 ### Model structure
 
