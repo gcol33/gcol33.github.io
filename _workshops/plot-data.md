@@ -100,20 +100,20 @@ Group 1 focused on data cleaning and standardization, though the discussion exte
 
 Karl has a personal list of data sources that he considers when starting new projects, which could be useful for others as well. The group discussed how different sources are used inconsistently across projects and how a more unified approach could improve data handling. They also explored how to integrate data into department-wide standards and debated naming conventions for plot IDs, weighing the benefits of composite vs. free-standing primary keys and the need to define a normal form for structuring data. As the discussion got sidetracked they tried to refocus by working backward from the goal of what they want.
 
-The group saw value in creating checklists and workflows, potentially including code snippets, but saw challenges in how to store, share, and especially maintain these resources to keep them up to date. While the discussion was not highly structured, important points were raised.
+The group saw value in creating checklists and workflows, potentially including code snippets, but saw challenges in how to store, share, and especially maintain these resources to keep them up to date. The discussion was not highly structured.
 
 #### Group 2: Topic 3 - Taxonomic standardization
 
 *Participants: Joni, Ekin, Wolfgang*
 
-The group discussed the challenges of taxonomic harmonization and how to approach it effectively. One key takeaway was the importance of clarifying needs before starting:
+The group discussed the challenges of taxonomic harmonization and how to approach it effectively. They emphasized clarifying needs before starting:
 
 <ul>
 <li><p>Small-scale studies → Manual verification may be manageable.</p></li>
 <li><p>Large-scale datasets → Automation is necessary</p></li>
 </ul>
 
-They also considered the scope of harmonization, emphasizing the need to avoid unnecessary complexity. A major question that should always be asked is whether subspecies and varieties need to be included, as this can significantly increase the workload. These are the main R packages people are using:
+They also considered the scope of harmonization, emphasizing the need to avoid unnecessary complexity. We should always ask whether to include subspecies and varieties, as this can significantly increase the workload. These are the main R packages people are using:
 
 <ul>
 <li><p>WFO (World Flora Online) is the main reference people are using right now</p></li>
@@ -121,7 +121,7 @@ They also considered the scope of harmonization, emphasizing the need to avoid u
 <li><p>taxize (allows matching across multiple sources, including WFO, GBIF, and ITIS)</p></li>
 </ul>
 
-The group noted that The Plant List has been discontinued, requiring users to rely on more current tools. But also with these tools challenges remain. One such issue is fuzzy matching, which is not always reliable and should be used cautiously. Difficulties also arise when standardizing aggregates, varieties, and hybrids, as they do not always fit neatly into existing frameworks. The group suggested that a list of known issues could help prevent recurring problems and provide clearer guidelines for future users.
+The group noted that The Plant List has been discontinued, requiring users to rely on more current tools. Even with these tools, fuzzy matching is not always reliable and should be used cautiously. Difficulties also arise when standardizing aggregates, varieties, and hybrids, as they do not always fit neatly into existing frameworks. The group suggested that a list of known issues could help prevent recurring problems and provide clearer guidelines for future users.
 
 #### Group 3: Topic 4 - Linking to other Data Sources
 

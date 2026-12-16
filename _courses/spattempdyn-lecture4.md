@@ -62,7 +62,7 @@ The second equilibrium point is not stable (in the sense that small perturbation
 
 ## Rosenzweig-MacArthur Model: Adding Density Dependence
 
-The Lotka-Volterra model assumes that prey populations grow exponentially when predators are absent. In reality, prey populations experience resource limitations. The Rosenzweig-MacArthur model introduces density dependence in the prey equation:
+The Lotka-Volterra model assumes that prey populations grow exponentially when predators are absent. Prey populations experience resource limitations. The Rosenzweig-MacArthur model introduces density dependence in the prey equation:
 
 $$\frac{dx}{dt} = r x \left( 1 - \frac{x}{K} \right) - a y h(x)$$
 $$\frac{dy}{dt} = -d y + c y h(x),$$
@@ -85,4 +85,4 @@ Here, $T_h$ (handling time) represents the time a predator spends processing eac
 
 These models show that predator-prey dynamics are inherently cyclic, with feedback loops driven by food availability and predation pressure. While the Lotka-Volterra model predicts oscillations without dampening, real-world systems include stabilizing factors such as prey refuge, alternative food sources, and adaptive predator behavior. The Rosenzweig-MacArthur model and functional response modifications provide more realistic population regulation.
 
-This lecture introduced key predator-prey models, highlighting how they predict population cycles and how density dependence and functional responses modify these interactions. Future lectures will extend these ideas by incorporating spatial effects and stochasticity into ecological models.
+Future lectures will extend these ideas by incorporating spatial effects and stochasticity into ecological models.

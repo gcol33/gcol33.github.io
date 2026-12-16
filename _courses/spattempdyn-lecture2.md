@@ -65,7 +65,7 @@ which has the well-known solution ($ \int dt$ on both sides)
 
 $$N_t = N_0 \cdot e^{r t},$$
 
-where $N_0$ is the initial population size. An important property of the exponential model is the doubling time, which describes the time required for the population to double in size. Setting $ N_t = 2N_0 $ in the exponential growth equation,
+where $N_0$ is the initial population size. In the exponential model, the doubling time is the time required for the population to double in size. Setting $ N_t = 2N_0 $ in the exponential growth equation,
 
 $$2N_0 = N_0 \cdot e^{r \cdot t_{\text{double}}}$$
 

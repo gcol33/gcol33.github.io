@@ -24,7 +24,7 @@ breadcrumb:
 
 [AnimalCLEF 2026](https://www.imageclef.org/AnimalCLEF2026), the individual animal re-identification task at the LifeCLEF Lab of [CLEF 2026](https://clef2026.clef-initiative.eu/), ran from 1 February to 7 May 2026 and drew 230 teams. Competitors must assign every test image to an identity cluster across four species: Eurasian lynx, fire salamander, loggerhead sea turtle, and Texas horned lizard. The test set mixes known training individuals with completely unseen ones; submissions are scored by Adjusted Rand Index (ARI), which measures pairwise cluster consistency against hidden ground-truth identities. Both false merges and missed merges hurt, and novel individuals must be assigned to a cluster; the scoring gives no credit for leaving them isolated.
 
-Each species demands something different. Lynx coat patterns and turtle scute arrangements separate cleanly on global appearance descriptors; salamander spot patterns and lizard ventral markings need local feature matching to tell individuals apart at fine scale. The test set spans 2,409 images (946 lynx, 689 salamander, 500 sea turtle, 274 horned lizard); the mix of known and novel individuals varies by species, which shapes the pipeline design for each.
+Lynx coat patterns and turtle scute arrangements separate cleanly on global appearance descriptors; salamander spot patterns and lizard ventral markings need local feature matching to tell individuals apart at fine scale. The test set spans 2,409 images (946 lynx, 689 salamander, 500 sea turtle, 274 horned lizard); the mix of known and novel individuals varies by species, which shapes the pipeline design for each.
 
 ## Result
 

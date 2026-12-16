@@ -25,7 +25,7 @@ breadcrumb:
 
 ## Species Distribution Modeling (SDM)
 
-The first lecture set the foundation for everything that followed. Before jumping into Bayesian frameworks or tree ensembles, we revisited the basic structure of species distribution models (SDMs) and what they actually estimate. The guiding question was simple: *given a set of environmental conditions, what is the probability that a species occurs at a given site?*
+In the first lecture, before turning to Bayesian frameworks or tree ensembles, we revisited the basic structure of species distribution models (SDMs) and what they actually estimate. *Given a set of environmental conditions, what is the probability that a species occurs at a given site?*
 
 ### Model structure
 
@@ -131,7 +131,7 @@ By the end of the lecture, the group had implemented a simple Bayesian logistic 
 
 ## Bayesian Additive Regression Trees (BART)
 
-The third lecture introduced the central method of the workshop: Bayesian Additive Regression Trees (BART). To understand it, we first revisited how a single regression tree works. Then we built up to the idea of combining many of them under a Bayesian framework.
+The third lecture introduced Bayesian Additive Regression Trees (BART). To understand it, we first revisited how a single regression tree works. Then we built up to the idea of combining many of them under a Bayesian framework.
 
 ### Regression Trees
 
@@ -286,7 +286,7 @@ $$y_i = f(\mathbf{x}_i) + a_{g[i]} + \varepsilon_i,$$
 
 where $f(\mathbf{x}_i)$ is the sum-of-trees prediction, and $a_{g[i]}$ is a random effect that captures structured residual variation. Both components are estimated jointly in the Bayesian framework, allowing uncertainty in $f$ and $a$ to interact naturally.
 
-In hierarchical ecological data, such as multiple observations per site, spatial clusters of plots, or repeated surveys across years, this structure is very important. Without it, models can conflate within-group correlation with environmental effects, leading to overconfident estimates and inflated variable importance.
+In hierarchical ecological data, such as multiple observations per site, spatial clusters of plots, or repeated surveys across years, models that ignore this structure can conflate within-group correlation with environmental effects, leading to overconfident estimates and inflated variable importance.
 
 ### Posterior Estimation
 

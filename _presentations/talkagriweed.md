@@ -51,7 +51,7 @@ After the coffee break, Georg Martin Hörmann presented risk maps for current an
 <li><p><strong>Local level:</strong> At the within-plot scale, both the proportion and relative cover of neophytes doubled over time. In contrast, archaeophytes remained largely stable in both occurrence and abundance. The local spread was not only determined by common species but also by less frequent, yet locally dominant neophytes such as Galinsoga quadriradiata and Amaranthus retroflexus. Climatic and geographic factors also played a role: warmer temperatures increased the likelihood of neophyte presence, whereas both latitude and longitude had negative effects on their local abundance.<br></p></li>
 </ul>
 
-<p class="mb-3">Together, these results underline a clear and consistent trend: Neophytes have become increasingly dominant in Central European arable fields over the last century, while archaeophytes have shown little change. Importantly, the dynamics differ between scales. Regional spread is driven mainly by widespread species, whereas local dominance can also emerge from less common but aggressive weeds.</p>
+<p class="mb-3">Neophytes have become increasingly dominant in Central European arable fields over the last century, while archaeophytes have shown little change. Regional spread is driven mainly by widespread species, whereas local dominance can also emerge from less common but aggressive weeds.</p>
 
 <p class="mb-3">This research became the basis of my first publication and now forms the first chapter of my PhD thesis, providing a detailed picture of how alien species are reshaping agricultural weed communities.</p>
 

@@ -25,7 +25,7 @@ Regional lists of alien species keep growing. First-record curves for most count
 
 ## What would explain it
 
-Two explanations are on the table, and they lead to very different futures.
+The two explanations differ in whether the gap closes over time.
 
 The first is time. Spread takes decades. A species recorded once at a port needs generations to reach a meadow 300 km inland, so a large regional pool may simply be a pool of species that have not arrived yet. Under this reading, local alien richness will catch up, and the current gap is invasion debt waiting to be paid.
 

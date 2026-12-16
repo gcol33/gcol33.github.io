@@ -32,7 +32,7 @@ The regional accumulation of alien species is well documented, but how this tran
 
 ## A New Overrepresentation Framework
 
-A key methodological contribution of the talk was the overrepresentation framework developed to handle the opportunistic sampling structure of the European Vegetation Archive (EVA). The database contains 1.9 million vegetation plots from 56 countries spanning nine decades, but habitats are sampled unevenly. Standard diversity indices and fidelity measures assume systematic sampling and break down when applied to such data.
+I presented the overrepresentation framework developed to handle the opportunistic sampling structure of the European Vegetation Archive (EVA). The database contains 1.9 million vegetation plots from 56 countries spanning nine decades, but habitats are sampled unevenly. Standard diversity indices and fidelity measures assume systematic sampling and break down when applied to such data.
 
 The framework reorganizes the data into hexagonal grid cells, each covering 863 km&sup2;, crossed with 10-year time windows. Within each cell, the species' habitat distribution is compared against the local background distribution of all plots. A species is classified as overrepresented in a habitat when its occurrence exceeds what would be expected given local availability. This approach provides a clear null model, controls for local sampling differences, and produces a categorical output directly usable as a response variable.
 
@@ -42,9 +42,9 @@ The analysis used a two-stage hurdle model. The first stage addressed whether a 
 
 ## Key Findings
 
-The results showed a clear residence time effect. Species present for fewer than 20 years had a 17% probability of occupying more than one habitat, rising to 57% for species with over 200 years of residence. Expected habitat counts increased from 1.21 to 2.04 across these cohorts.
+Species present for fewer than 20 years had a 17% probability of occupying more than one habitat, rising to 57% for species with over 200 years of residence. Expected habitat counts increased from 1.21 to 2.04 across these cohorts.
 
-Trait effects revealed an interesting pattern. Trees, vines, and long-lived perennials were less likely to cross the one-habitat threshold. However, long-lived perennials that did expand occupied 43% more habitats than expected, suggesting that once these species overcome initial barriers, they spread broadly.
+Trees, vines, and long-lived perennials were less likely to cross the one-habitat threshold. However, long-lived perennials that did expand occupied 43% more habitats than expected, suggesting that once these species overcome initial barriers, they spread broadly.
 
 At the habitat level, man-made and ruderal habitats served as the primary invasion gateway, accounting for 31% of first-habitat occurrences. Expansion pathways typically led from these disturbed habitats into dry grasslands, then to mesic and wet grasslands. Alpine grasslands and bogs showed the highest resistance to alien establishment.
 

@@ -67,7 +67,7 @@ Install with `install.packages("taxify")`; the first call downloads the name bac
 
 Read a WorldClim stack of 19 bioclim layers, turn every cell into a point, merge it with occurrences, and fit a GLM, and R stops with `cannot allocate vector of size 6.3 Gb`. The whole table has to sit in memory at once, and copy-on-modify means editing a single column can copy the entire thing. vectra fits the same model on rasters and tables too big to load into memory.
 
-Existing engines solve this at a price: Arrow brings a new memory format to build around, DuckDB is a full in-process SQL database, and Spark is a distributed cluster driven through a JVM. vectra stays inside plain R. Underneath it leans on one idea: read one chunk, fold it into a running result, and keep only that chunk in memory. Sums, counts, means, and even a regression's normal equations combine this way, so the same dplyr verbs you already write stream off disk and `collect()` pulls the result in pieces.
+Existing engines solve this at a price: Arrow brings a new memory format to build around, DuckDB is a full in-process SQL database, and Spark is a distributed cluster driven through a JVM. vectra stays inside plain R. It reads one chunk, folds it into a running result, and keeps only that chunk in memory. Sums, counts, means, and even a regression's normal equations combine this way, so the same dplyr verbs stream off disk and `collect()` pulls the result in pieces.
 
 ```r
 tbl_tiff("stack.tif") |>

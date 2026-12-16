@@ -95,7 +95,7 @@ The initial population raster was stored, defining the starting distribution of 
 
 $$N(x,y,t+1) = \sum_{i,j} p(i,j) \cdot N(i,j,t) + rN_t \left(1 - \frac{N_t}{K}\right)$$
 
-Combining dispersal kernels with density-dependent growth models showed how species expand over time, depending on movement patterns and local resource limits. Different dispersal kernels led to different outcomes. Exponential and Gaussian kernels resulted in localized spread, while fat-tailed kernels allowed for long-distance dispersal, which plays a key role in invasion dynamics.
+Combining dispersal kernels with density-dependent growth models showed how species expand over time, depending on movement patterns and local resource limits. Exponential and Gaussian kernels resulted in localized spread, while fat-tailed kernels allowed for long-distance dispersal, which plays a key role in invasion dynamics.
 
 Integrating population growth into the model made it possible to track how density dependence influences dispersal. The logistic model introduced carrying capacity limits, while the Beverton-Holt and Ricker models demonstrated different forms of competition and population regulation.
 

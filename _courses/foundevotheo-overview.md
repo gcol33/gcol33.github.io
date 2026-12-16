@@ -62,7 +62,7 @@ A major theme throughout the lecture was how Darwin structured his argument as a
 
 ### Darwin's Methodology
 
-This lecture emphasized that Darwin used a surprisingly modern approach. He combined inductive observation, hypothesis generation, and testing, much like today's hypothetico-deductive model.
+The lecture emphasized how Darwin combined inductive observation, hypothesis generation, and testing, much like today's hypothetico-deductive model.
 
 Though Darwin claimed to follow the Baconian method of pure induction, his actual process involved theory-driven inquiry. He read broadly, collected data, ran experiments, and used his findings to test emerging hypotheses. His work on seed dispersal, insect behavior, and barnacle classification are just a few examples of how hands-on and detail-oriented he was.
 

@@ -45,7 +45,7 @@ Finally, the workshop addressed repositories and licensing. We examined how to c
 
 A major concern was the handling of sensitive information. Personal data, medical records, or the locations of endangered species require protection. Anonymization, controlled access, and secure storage were presented as ways to balance usefulness with responsibility. Ethical practice extends beyond legal compliance. It includes fairness in attribution, clarity in ownership, and accountability in collaborative projects.
 
-The legal dimension is equally important. National regulations, institutional policies, and funder mandates all shape what can be shared and under what conditions. The workshop showed how these frameworks interact with practical choices about storage, sharing, and licensing. Researchers must be able to interpret them to avoid both accidental violations and unnecessary restrictions.
+National regulations, institutional policies, and funder mandates all shape what can be shared and under what conditions. The workshop showed how these frameworks interact with practical choices about storage, sharing, and licensing. Researchers must be able to interpret them to avoid both accidental violations and unnecessary restrictions.
 
 ## Licensing
 

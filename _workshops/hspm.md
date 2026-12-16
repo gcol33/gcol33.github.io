@@ -24,9 +24,9 @@ breadcrumb:
 
 ## Introduction to Hierarchical Models for Distribution and Abundance
 
-The opening session of the workshop set the foundation of hierarchical modelling by introducing the concept of HMs (hierarchical models) and explaining how they help us answer core ecological questions. These questions include: How many individuals are there? Where are they? How do abundance and distribution vary across space and time? And what environmental or demographic factors drive these patterns?
+The opening session introduced HMs (hierarchical models) through the ecological questions they help us answer. How many individuals are there? Where are they? How do abundance and distribution vary across space and time? And what environmental or demographic factors drive these patterns?
 
-At the heart of this framework lies the idea of *point patterns*. In theory, the most fundamental way to describe a population or community is as a realization of a stochastic point process. A point pattern consists of a set of spatial coordinates, with each point representing an individual organism. This can be modeled using a homogeneous or inhomogeneous point process,, depending on whether intensity (expected density of individuals) varies across space.
+In theory, the most fundamental way to describe a population or community is as a realization of a stochastic point process. A point pattern consists of a set of spatial coordinates, with each point representing an individual organism. This can be modeled using a homogeneous or inhomogeneous point process,, depending on whether intensity (expected density of individuals) varies across space.
 
 However, real-world data rarely take this ideal form. It's difficult to record exact locations for every individual, and spatially continuous models require mathematical tools like integrals that biologists often avoid. Moreover, data often come in aggregated formats, counts per site, presence/absence in grid cells, or summaries by administrative region. So instead of modeling point patterns directly, we summarize them into two main quantities:
 
@@ -43,7 +43,7 @@ This makes distribution a lower-information summary of abundance. It's useful wh
 
 The discussion also highlighted the scale dependence of both abundance and distribution. How we discretize space (how large our sampling units are) directly affects the interpretation of results. For instance, small units tend to have low occupancy (since many will contain zero individuals), while very large units may have occupancy close to one. This modifiable area unit problem complicates comparisons across studies and scales.
 
-Another key theme was measurement error. While point patterns have three types of error (location error, false positives, and false negatives), abundance and distribution data typically deal with only two: missed detections and false positives. Accounting for these errors is essential to avoid biased inference.
+While point patterns have three types of measurement error (location error, false positives, and false negatives), abundance and distribution data typically deal with only two: missed detections and false positives. Accounting for these errors is essential to avoid biased inference.
 
 The second half of the session introduced hierarchical models as the statistical framework best suited to deal with these complexities. A hierarchical model is a sequence of random processes, where each submodel represents a biological or observation process. For example:
 
@@ -67,13 +67,13 @@ where $ w_j $ is a spatial random effect.
 
 The benefit of this structure is twofold: First, it separates the ecological signal from the observation noise; second, it allows for flexible and realistic modeling of complex datasets, across space, time, and species.
 
-The takeaway message was clear: Hierarchical models are not just statistical tools, but conceptual frameworks that match the layered nature of ecological data. Whether we are modeling occupancy, abundance, detection, or their spatial and temporal patterns, hierarchical models allow us to describe the world more realistically and to account for the uncertainty that pervades all ecological observations.
+Hierarchical models are not just statistical tools, but conceptual frameworks that match the layered nature of ecological data. Whether we are modeling occupancy, abundance, detection, or their spatial and temporal patterns, hierarchical models allow us to describe the world more realistically and to account for the uncertainty that pervades all ecological observations.
 
 ## Foundations & Core Spatial Concepts
 
-The first lecture of the occupancy modeling workshop, led by Jeffrey Doser, introduced the fundamental concepts behind species distribution models that account for imperfect detection. The problem is simple in theory but difficult in practice: when studying a species' presence or absence across a landscape, how do we separate biological truth from observation error? This is particularly important in ecology, where even skilled observers may miss a species that is present, and absences may reflect limitations of detection rather than true absence.
+The first lecture of the occupancy modeling workshop, led by Jeffrey Doser, introduced the fundamental concepts behind species distribution models that account for imperfect detection. When studying a species' presence or absence across a landscape, how do we separate biological truth from observation error? Even skilled observers may miss a species that is present, and absences may reflect limitations of detection rather than true absence.
 
-To set the stage, the lecture began by discussing the kinds of questions ecologists often want to answer. These include understanding where species live, how effective conservation efforts have been, whether management changes influence entire communities, and how distributions shift over time. Each of these depends on having accurate knowledge of species occurrence, but our observations are always partial, noisy, and incomplete. Occupancy models were designed to deal with this reality.
+The lecture began with questions ecologists often ask about where species live, how effective conservation efforts have been, whether management changes influence entire communities, and how distributions shift over time. Each of these depends on having accurate knowledge of species occurrence, but our observations are always partial, noisy, and incomplete. Occupancy models were designed to deal with this reality.
 
 We started by comparing different types of species data: presence-only data (where we know only where a species has been seen), presence-absence data (which also record when a species wasn't observed), and count data (which record how many individuals were detected). The focus here was on presence-absence data collected through repeated surveys, what [MacKenzie et al. (2002)](https://www.researchgate.net/publication/228821155_Estimating_Site_Occupancy_Rates_When_Detection_Probabilities_Are_Less_Than_One) call *detection/nondetection* data. For example, at a given site, a species might be seen during the first and last visit, but missed in between. This type of dataset allows us to start modeling both the probability that a species is present and the probability that it is detected.
 
@@ -95,9 +95,9 @@ where $ p_{j,k} $ is the detection probability, possibly depending on covariates
 
 $$\text{logit}(p_{j,k}) = \alpha_0 + \alpha_1 w_{1jk} + \dots + \alpha_Q w_{Qjk}$$
 
-Together, these two components form a hierarchical model that allows us to estimate both presence and detectability. This is powerful because it lets us distinguish a true absence from a non-detection.
+Together, these two components form a hierarchical model that allows us to estimate both presence and detectability. This lets us distinguish a true absence from a non-detection.
 
-Of course, the model depends on some assumptions. Most importantly, the occupancy state must remain constant during the survey period: This is the *closure assumption*. The model also assumes no false positives (i.e. if the species is detected, it is truly there), that detections are independent across surveys, and that all relevant variation in detection is explained by covariates.
+The occupancy state must remain constant during the survey period: This is the *closure assumption*. The model also assumes no false positives (i.e. if the species is detected, it is truly there), that detections are independent across surveys, and that all relevant variation in detection is explained by covariates.
 
 Bayesian models provide full posterior distributions, making uncertainty transparent and interpretable. They are more flexible and more naturally handle latent variables and hierarchical structures, especially when extending to spatial or multi-species models. In practice, Bayesian occupancy models are estimated using MCMC (Markov Chain Monte Carlo), which iteratively samples from the posterior distribution of each parameter.
 
@@ -125,7 +125,7 @@ Gaussian processes can be embedded in occupancy models by letting the occupancy 
 
 We explored how changing the parameters affects the spatial surface. Increasing $ \sigma^2 $ increases the overall variability in the spatial effect, while changing $ \phi $ alters the spatial scale of correlation. Small values of $ \phi $ yield long-range dependence, while large values yield short-range dependence. Visualizing these surfaces helps to understand what the model is capturing.
 
-The key advantage of spatial models is that they reduce bias and improve inference by properly accounting for spatial dependence. However, this comes at a computational cost, since Gaussian process models require storing and inverting large covariance matrices.
+Spatial models reduce bias and improve inference by properly accounting for spatial dependence. However, this comes at a computational cost, since Gaussian process models require storing and inverting large covariance matrices.
 
 The final part of the foundations addressed the computational challenges of fitting Gaussian process models when the number of locations becomes large. This is the so-called big-$ n $ problem. When we assign a Gaussian process prior to the spatial random effect, the covariance matrix $\mathbf{C}$ is $ J \times J $, where $ J $ is the number of locations. For small $ J $, such as 5 or 10, inversion is trivial. But as $ J $ grows, the cost of storing and inverting $\mathbf{C}$ scales as $ O(J^2) $ and $ O(J^3) $, respectively. For $ J = 1000 $, this already becomes infeasible, and with $ J = 1600 $, computation is prohibitively slow.
 
@@ -141,7 +141,7 @@ Several strategies have been developed to make Gaussian processes scalable:
 
 Among these, the lecture focused in detail on Nearest Neighbor Gaussian Processes (NNGPs), introduced by [Datta et al. (2016)](https://pubmed.ncbi.nlm.nih.gov/29720777/) and further developed by [Finley et al. (2019)](https://pmc.ncbi.nlm.nih.gov/articles/PMC6753955/). NNGPs offer a sparse and scalable approximation to full GPs, while retaining the same model structure and interpretation. That is, NNGPs have the same spatial parameters as GPs and generate similar spatial surfaces, but can be applied to much larger datasets.
 
-The conceptual foundation of NNGPs is surprisingly intuitive. First, spatial locations are ordered, often just along the x-axis. Then, for each location, we define a set of its $ m $ nearest neighbors (subject to the ordering). The key idea is that the spatial random effect at each location is assumed to depend only on the values of these neighbors. This assumption introduces *conditional independence*, which is the heart of what makes the approach computationally efficient.
+In an NNGP, spatial locations are first ordered, often just along the x-axis. Then, for each location, we define a set of its $ m $ nearest neighbors (subject to the ordering). The spatial random effect at each location is assumed to depend only on the values of these neighbors. This assumption introduces *conditional independence*, which makes the approach computationally efficient.
 
 Instead of a dense $ J \times J $ covariance matrix, NNGPs produce a sparse matrix. Each entry depends only on a small set of nearby locations. As a result, the storage requirement drops to $ O(Jm^2) $, and computation scales as $ O(Jm^3) $. Because $ m \ll J $, the savings are substantial. And unlike low-rank methods, NNGPs preserve local variation and perform well in capturing short-range spatial structure.
 
@@ -151,9 +151,9 @@ In practical terms, the [`spOccupancy`](https://doserlab.com/files/spoccupancy-w
 
 The focus shifted to the implementation and interpretation of spatial occupancy models, specifically, how to fit and understand them using the [`spOccupancy`](https://doserlab.com/files/spoccupancy-web/) package. While previous lectures laid out the theory behind spatial processes and modeling frameworks like Gaussian processes and their scalable approximations, this lecture applied those tools directly to the occupancy context.
 
-The foundation remains the same: the basic occupancy model consists of two components. The ecological or occupancy sub-model defines the true presence or absence of a species at each site, while the detection sub-model accounts for imperfect observations. These are combined in a hierarchical Bayesian framework, allowing uncertainty to be modeled explicitly.
+The basic occupancy model consists of two components. The ecological or occupancy sub-model defines the true presence or absence of a species at each site, while the detection sub-model accounts for imperfect observations. These are combined in a hierarchical Bayesian framework, allowing uncertainty to be modeled explicitly.
 
-This time, the motivation was framed using a real-world example: The European goldfinch in Switzerland. The goal was to determine whether including spatial structure improves model performance and produces a more realistic species distribution map. The short answer is yes: spatial models provide more accurate predictions, more realistic estimates of uncertainty, and deeper insight into unmeasured ecological processes.
+This time, the motivation was framed using a real-world example: The European goldfinch in Switzerland. The goal was to determine whether including spatial structure improves model performance and produces a more realistic species distribution map. The spatial models performed better and produced a more realistic map. They provide more accurate predictions, more realistic estimates of uncertainty, and deeper insight into unmeasured ecological processes.
 
 But why is residual spatial autocorrelation so common in species distributions? First, because ecological drivers like habitat suitability or environmental gradients often have spatial structure, and many of these drivers are unmeasured or unknown. Second, because species themselves interact with space, through dispersal, conspecific attraction, and biotic interactions. As a result, nearby locations tend to be more similar than distant ones, even after accounting for known covariates.
 
@@ -188,7 +188,7 @@ The total number of MCMC samples is the product of `n.batch` and `batch.length`.
 
 The classic framework for occupancy studies uses a grid of $ J $ sites, each visited $ K $ times. These repeated surveys allow estimation of both the occupancy probability $ \psi $ and the detection probability $ p $, which are confounded in single-visit datasets. The observed detection histories, such as $[1, 0, 0, 1]$, are used to infer whether a species is truly present but missed, or genuinely absent.
 
-Choosing the right number of sites and visits is nontrivial. It depends on your goals. Do you want to estimate occupancy with a given precision? Compare two habitats? Detect a trend over time? Evaluate a new detection method? Or model population dynamics? The optimal survey effort looks different for each objective.
+The right number of sites and visits depends on your goals. Do you want to estimate occupancy with a given precision? Compare two habitats? Detect a trend over time? Evaluate a new detection method? Or model population dynamics?
 
 For basic estimation of occupancy, the main concern is the cumulative detection probability, defined as:
 

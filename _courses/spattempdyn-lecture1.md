@@ -28,13 +28,13 @@ next_chapter:
 math: true
 ---
 
-The lecture started with a basic but crucial question: What is a model? In the context of ecology, a model is a simplified representation of reality, designed to capture the essential processes of an ecological system while ignoring unnecessary complexity. This abstraction is necessary because ecological systems are highly complex, with countless interactions between organisms, their environment, and external influences. Models allow us to test hypotheses, explore scenarios, and make predictions by focusing on key processes rather than every possible detail.
+We began by asking what a model is. In the context of ecology, a model is a simplified representation of reality, designed to capture the essential processes of an ecological system while ignoring unnecessary complexity. This abstraction is necessary because ecological systems are highly complex, with countless interactions between organisms, their environment, and external influences. Models allow us to test hypotheses, explore scenarios, and make predictions by focusing on key processes rather than every possible detail.
 
-A model must be built with a specific purpose in mind. This was illustrated through an example: How do invasive cats impact native bird populations on an island? The ecological system is complex, but by identifying key processes, i.e. birth, death, migration, and predation, we can construct a model that captures the core dynamics affecting bird populations. This process of simplification and structuring is at the heart of ecological modelling.
+A model must be built with a specific purpose in mind. For example, how do invasive cats impact native bird populations on an island? The ecological system is complex, but by identifying key processes, i.e. birth, death, migration, and predation, we can construct a model that captures the core dynamics affecting bird populations.
 
 ## The Modelling Cycle
 
-A main takeaway from the lecture was the modelling cycle, which provides a structured approach to developing ecological models. The process follows six main steps:
+The modelling cycle provides a structured approach to developing ecological models. The process follows six main steps:
 
 1. Formulating the research question (Clearly defining what needs to be studied and what hypotheses should be tested)
 
@@ -84,7 +84,7 @@ After 24 hours, this leads to a massive population size:
 
 $$N_{24} = 16,777,216$$
 
-Of course, unlimited exponential growth is not realistic because resources eventually become limited, leading to constraints that require more advanced models like logistic growth.
+Unlimited exponential growth is not realistic because resources eventually become limited, leading to constraints that require more advanced models like logistic growth.
 
 ### Quadratic Growth and Interaction Effects
 
