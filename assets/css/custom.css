@@ -1535,7 +1535,7 @@ nav .dropdown-menu .nav-link {
 }
 
 @media (max-width: 991px) {
-    #main-content .container {
+    #main-content .container:not(.hero-container) {
         padding-bottom: 20px;
     }
 
